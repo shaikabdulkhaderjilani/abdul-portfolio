@@ -93,19 +93,21 @@ export const PROJECTS = [
     color: "#2997FF",
     liveUrl: "https://leadpulse-outreach-engine.streamlit.app",
   },
-  // {
-  //   id: "floorwise",
-  //   category: "Enterprise Operations Web App",
-  //   title: "Floorwise Issue Tracker",
-  //   tagline: "Structured ticket resolution across multi-floor operations.",
-  //   description:
-  //     "Full-stack issue management and ticketing dashboard enabling teams to log, assign, and track facility or operational bottlenecks in real time.",
-  //   metrics: "Real-Time Status & Role Tracking",
-  //   tech: ["React", "Node.js", "Express", "REST API"],
-  //   color: "#22C55E",
-  //   liveUrl: "https://floorwise-tracker.vercel.app",
-  //   githubUrl: "https://github.com/shaikabdulkhaderjilani/floorwise-issue-tracker",
-  // },
+  {
+  id: "ig-auto-dm",
+  title: "IG Auto-DM Automation",
+  category: "Automation & AI",
+  description:
+    "Automated Instagram comment-to-DM workflow built with Python and FastAPI to engage commenters and capture leads instantly.",
+  techStack: ["Python", "FastAPI", "Instagram Graph API", "Webhooks"],
+  githubUrl: "https://github.com/shaikabdulkhaderjilani/ig-auto-dm",
+  liveUrl: "", // Live URL unte ikkada pettu, lekapothe empty or omit cheyyi
+  highlights: [
+    "Real-time webhook handling for Instagram post comments",
+    "Automated personalized direct message responses",
+    "Designed for cloud deployment and lead capture workflows"
+  ]
+  },
   {
     id: "cookie-store",
     category: "Food-Tech Ordering Platform",
