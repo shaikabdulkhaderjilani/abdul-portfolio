@@ -6,7 +6,7 @@ export const PROFILE = {
   subTagline: "I build high-converting web apps, e-commerce platforms, and custom AI automation systems that save hours and scale revenue.",
   email: "shaikabdulkhaderjilani0@gmail.com",
   linkedin: "https://www.linkedin.com/in/jilani55",
-  github: "https://github.com/shaikabdulkhaderjilanii",
+  github: "https://github.com/shaikabdulkhaderjilani",
   location: "Hyderabad, India",
   availability: "Available for Freelance Projects",
 };
@@ -92,21 +92,25 @@ export const PROJECTS = [
     tech: ["Python", "Streamlit", "Google Maps API", "SMTP Automation"],
     color: "#2997FF",
     liveUrl: "https://leadpulse-outreach-engine.streamlit.app",
+    githubUrl: "https://github.com/shaikabdulkhaderjilani/leadpulse-outreach-engine",
   },
   {
-  id: "ig-auto-dm",
-  title: "IG Auto-DM Automation",
-  category: "Automation & AI",
-  description:
-    "Automated Instagram comment-to-DM workflow built with Python and FastAPI to engage commenters and capture leads instantly.",
-  techStack: ["Python", "FastAPI", "Instagram Graph API", "Webhooks"],
-  githubUrl: "https://github.com/shaikabdulkhaderjilani/ig-auto-dm",
-  liveUrl: "", // Live URL unte ikkada pettu, lekapothe empty or omit cheyyi
-  highlights: [
-    "Real-time webhook handling for Instagram post comments",
-    "Automated personalized direct message responses",
-    "Designed for cloud deployment and lead capture workflows"
-  ]
+    id: "ig-auto-dm",
+    category: "Automation & AI",
+    title: "IG Auto-DM Automation",
+    tagline: "Instant comment-to-DM replies and lead capture on autopilot.",
+    description:
+      "Automated Instagram comment-to-DM workflow built with Python and FastAPI to engage commenters and capture leads instantly.",
+    metrics: "Real-Time Webhook & Auto-DM Flow",
+    tech: ["Python", "FastAPI", "Instagram Graph API", "Webhooks"],
+    color: "#2997FF",
+    liveUrl: "",
+    githubUrl: "https://github.com/shaikabdulkhaderjilani/ig-auto-dm",
+    highlights: [
+      "Real-time webhook handling for Instagram post comments",
+      "Automated personalized direct message responses",
+      "Designed for cloud deployment and lead capture workflows",
+    ],
   },
   {
     id: "cookie-store",
@@ -119,7 +123,7 @@ export const PROJECTS = [
     metrics: "0% Aggregator Commission Fees",
     tech: ["MERN Stack", "Tailwind CSS", "Mongoose"],
     color: "#F59E0B",
-    liveUrl: "#",
+    liveUrl: "",
   },
   {
     id: "aqua-man-05",
@@ -131,7 +135,7 @@ export const PROJECTS = [
     metrics: "10K+ Organic Followers • ₹0 Ad Spend",
     tech: ["Content Strategy", "Reels Editing", "Retention Hooks", "Audience Growth"],
     color: "#F59E0B",
-    liveUrl: "#",
+    liveUrl: "",
   },
 ];
 
