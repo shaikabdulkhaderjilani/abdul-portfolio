@@ -104,7 +104,7 @@ export const PROJECTS = [
     metrics: "Real-Time Webhook & Auto-DM Flow",
     tech: ["Python", "FastAPI", "Instagram Graph API", "Webhooks"],
     color: "#2997FF",
-    liveUrl: "",
+    liveUrl: "https://ig-auto-dm-alwy.onrender.com/",
     githubUrl: "https://github.com/shaikabdulkhaderjilani/ig-auto-dm",
     highlights: [
       "Real-time webhook handling for Instagram post comments",
